@@ -1,0 +1,33 @@
+{
+  "product": [
+    {
+      "name": "saifullah nky",
+      "image": "Pasta.jpg",
+      "price": "1000",
+      "ratting": "5",
+      "id": "gGBkT-XD1zM"
+    },
+    {
+      "name": "Abdullah al Misbah",
+      "image": "Fry_Nurger.jpg",
+      "price": "8239",
+      "ratting": "3",
+      "id": "_sjasO4La60"
+    },
+    {
+      "name": "Aman ullah ",
+      "image": "Chicken_Cheese_Pizza.jpg",
+      "price": "339",
+      "ratting": "4",
+      "id": "DHPbaNEhAxA"
+    },
+    {
+      "name": "ahsanullah",
+      "image": "Pasta.jpg",
+      "price": "337",
+      "ratting": "2",
+      "id": "gyDXlQDgURM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
